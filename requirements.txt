@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+openpyxl
+python-docx
+pillow
+google-genai>=1.0
+anthropic>=2.18
